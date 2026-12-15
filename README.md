@@ -166,3 +166,7 @@ This analysis will provide insights into:
 - **Problem Solving**: Complex multi-table queries and subqueries
 - **Data Quality**: Handling real-world data inconsistencies
 - **Documentation**: Clear, commented, and maintainable code
+
+## License
+
+MIT. See `LICENSE`.
