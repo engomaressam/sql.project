@@ -33,8 +33,6 @@ Any MySQL 8 server works (the course used the IBM Skills Network MySQL lab). The
 ├── chicago_public_schools.sql          # Schools data dump file
 ├── chicago_socioeconomic_data.sql      # Socioeconomic data dump file
 ├── chicago_data_analysis_solutions.sql # Complete solution queries
-├── project.overview.md                 # Project requirements
-├── project.instructions.md             # Detailed instructions
 └── README.md                          # This file
 ```
 
